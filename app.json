@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Guarulhos Turismo",
+    "slug": "guarulhos-turismo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "web": {
+      "bundler": "metro"
+    },
+    "platforms": ["ios", "android", "web"]
+  }
+}
